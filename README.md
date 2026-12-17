@@ -66,4 +66,3 @@ Configure your database and email credentials using environment variables in `ap
    http://localhost:8080/
    ```
 
-
